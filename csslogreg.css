@@ -1,0 +1,55 @@
+.bg{
+  width: 100%;
+position: absolute;
+z-index: -1;
+opacity: 0.6;
+top: 0%;
+left: 0%;
+position: fixed;
+background-size: cover;
+  background-position: center center;
+  filter: blur(5px);
+  -webkit-filter: blur(5px);
+  z-index: -1;
+  background-attachment: fixed;
+  text-align:centre;
+  background-position: center center;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-toggle {
+  display: block;
+  padding: 0px;
+
+  cursor: pointer;
+}
+
+.dropdown-options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1;
+  display: none;
+  max-height: 200px;
+  max-width: max-content;
+  overflow-y: auto;
+}
+
+.dropdown:hover .dropdown-options {
+  display: block;
+}
+
+.dropdown-options a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.dropdown-options a:hover {
+  background-color: #433e3e8b;
+}
